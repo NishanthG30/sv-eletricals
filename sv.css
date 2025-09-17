@@ -135,7 +135,7 @@ body {
 
 /* Hero Section */
 .hero {
-  background: linear-gradient(rgba(60, 60, 60, 0.6), rgba(37, 37, 37, 0.6)),
+  background: linear-gradient(rgba(89, 89, 89, 0.6), rgba(61, 61, 61, 0.6)),
     url("sv.img1.jpg");
   background-size: cover;
   background-position: center;
@@ -336,11 +336,11 @@ body {
   gap: 30px;
 }
 
-.section-title h2 {
-  color: #fffdfd;
+.section-title h1 {
+  color: rgb(1, 1, 95);
 }
 .section-title p {
-  color: #070161;
+  color: #f1f0f1;
   font-weight: 900;
   font-size: x-large;
 }
